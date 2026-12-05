@@ -107,3 +107,8 @@ So initial plan of using PostgreDB changed onto SQLite
 - Completed Brainstorming with Claude, 
 - Update both md for reference.
 - Proceed with building
+
+~1:10pm
+- Claude completed building the code
+- Claude shows flow process, I verified that it follows instruction regarding to the original docs
+- Adds documentation and AI Working Journal
