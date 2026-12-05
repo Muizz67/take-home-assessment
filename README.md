@@ -4,7 +4,9 @@ Take-home assessment for the Young Graduate Program (Full-stack Developer).
 
 One Angular app for **claimants** (report an incident, track it, answer questions, see the decision) and **claims staff** (pick up claims, assess, approve/reject, settle, see team workload and liability exposure). The FastAPI backend enforces every rule; the UI never decides permissions on its own.
 
-**Docs:** [Workflow](docs/workflow.md) · [Architecture](docs/architecture.md) · [AI working journal](docs/ai-working-journal.md)
+**Docs:** [Workflow](docs/workflow.md) · [Architecture](docs/architecture.md) · [AI working journal](docs/ai-working-journal.md) · [Early notes](docs/journal/early-notes.md)
+
+The AI working journal and early notes were written in Obsidian as I worked, then copied into this repo. The only change was turning Obsidian `[[links]]` in my own writing into normal links; the ones left inside quoted prompts are exactly what I typed. Early notes are my own thinking before any AI brainstorming.
 
 ## Run it
 

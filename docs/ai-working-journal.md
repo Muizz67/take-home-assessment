@@ -2,7 +2,7 @@
 
 
 Started at ~10:30 pm - Saturday
-- Understanding the problem, workflow, what should be added here [[Early notes]].
+- Understanding the problem, workflow, what should be added here [Early notes](journal/early-notes.md).
 
 11:06 pm
 - Created GitHub repo
