@@ -1,0 +1,5 @@
+backend/.venv/
+backend/cms.db
+backend/storage/
+__pycache__/
+.pytest_cache/
